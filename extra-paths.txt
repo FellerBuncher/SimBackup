@@ -1,0 +1,14 @@
+# Extra files or folders SimBackup should include (one per line, # = comment).
+# Tokens are re-mapped to the new PC on restore:
+#   %SAVEDGAMES%  %APPDATA%  %LOCALAPPDATA%  %LOCALLOW%  %DOCUMENTS%  %PUBLICDOCS%
+#   %PROGRAMDATA%  %PROGRAMFILES%  %PROGRAMFILESX86%  %USERPROFILE%  %DCSINSTALL%
+# Plain absolute paths (e.g. D:\Sim\Profiles) are restored to the same path, if that drive exists.
+#
+# Good things to list here:
+#   - the folder where you keep exported VPC Configurator / VPforce Rhino / MOZA Cockpit profiles
+#   - files you modified inside the DCS install folder, for example:
+#       %DCSINSTALL%\Mods\aircraft\FA-18C\Cockpit\Scripts\MAIN_MFD\indicator\init.lua
+#
+# Examples:
+# D:\Sim\DeviceProfiles
+# %DOCUMENTS%\My Sim Profiles
