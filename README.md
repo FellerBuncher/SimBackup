@@ -55,8 +55,17 @@ Not backed up:
 
 ## Options
 
+The `.cmd` files call `SimBackup.ps1` with `-Mode Scan`, `Backup`, `Restore` or `FixGuids`, and pass on any extra options:
+
 ```
+-Destination D:\SimBackups   where Backup writes the zip (default: Backups\ next to the tool)
+-KeepLast 5               after a backup, keep only the 5 newest zips in that folder
+-BackupFile X:\...zip     which zip Restore uses (otherwise it asks)
 -Only DCS,StreamDeck      -Skip Extras            limit categories
+-Lean                     leave out Liveries and Mods
+-IncludeTracks            -IncludeScreenshots     also back up Tracks / Screenshots
+-IncludeProgramFiles      also restore config files into Program Files
+-RestoreWindowsCalibration  also restore Windows joystick calibration
 -DryRun                   show the restore / device-ID plan only
 -DcsInstallPath E:\DCS    when DCS is not found in the registry
 -DcsSavedGamesName DCS    force the target Saved Games folder name
