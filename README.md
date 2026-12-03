@@ -3,6 +3,11 @@
 Backs up and restores DCS World and sim-peripheral settings, so a fresh Windows/DCS install is up and running fast. It still works when the new install is on another drive, in another folder, or on another PC.
 It needs only Windows PowerShell 5.1, which every Windows 10/11 install has.
 
+## Download
+
+Get `SimBackup-<version>.zip` from the repository's **Releases** page. Before extracting it, right-click the zip, choose **Properties** and tick **Unblock**. Then extract it anywhere.
+When updating an older copy, keep your own `extra-paths.txt` and `Backups\` folder. Changes per version are listed in `CHANGELOG.md`.
+
 ## Use
 
 Double-click **`SimBackup.cmd`** to open the window. It has three pages: Back up, Restore and Fix device IDs. Each page has a Preview button that shows exactly what will happen without changing anything. The output of every run streams into the log at the bottom. Your choices (backup folder, options, last zip) are remembered in `%APPDATA%\SimBackup\gui.json`.
