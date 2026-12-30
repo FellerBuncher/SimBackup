@@ -86,3 +86,7 @@ Categories: DCS, DCSInstall, MOZA, VPforce, TelemFFB, Virpil, TrackIR, Thrustmas
 
 - Virpil, VPforce Rhino and MOZA bases store their active profile in the device itself, and a Windows reinstall doesn't touch it. Exported profile files only matter after a firmware reset, so keep them in a folder listed in `extra-paths.txt`.
 - Run `1 - Scan (preview).cmd` on your sim PC once to check which vendor folders it finds. If something is missing, add its folder to `extra-paths.txt`.
+
+## License
+
+Free to use, but not to change: see [LICENSE](LICENSE). Parts made by others keep their own licences.
